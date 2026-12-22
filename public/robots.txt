@@ -1,0 +1,5 @@
+# Sökmotorer och AI-tjänster får läsa hela sajten.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.apear.se/sitemap.xml

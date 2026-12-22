@@ -1,0 +1,53 @@
+# Apear
+
+> Ljudbolag i Stockholm sedan 2011. Vi spelar in ljud på plats och gör ljudläggning, ljuddesign och mix för film, reklam, TV och dokumentär.
+
+Apear AB grundades 2011 i Stockholm och drivs av Erik Johansson och Edvard Saare. Studion ligger på Åsögatan i Stockholm och tekniklagret i Hägersten. Uppdrag i Sverige och internationellt.
+
+## Location-ljud
+- Film: Dialog och synkljud på inspelningsplatsen, plus de effekter och miljöer som behövs i efterarbetet. Exempel: Den blomstertid nu kommer.
+- Reklam och content: Dialog, trådlösa mikrofoner och playback på inspelningen. Exempel: Nordax, Tele2, Aquadental, Kvibille.
+- TV: Flerspårsinspelning i studio och på plats, för enstaka program eller många säsonger. Exempel: Röret, Koppla av, Matkanalen av Arla.
+- Intervju och dokumentär: Rent tal i alla miljöer, från en ensam person till samtal med flera deltagare. Exempel: Axess TV.
+- Musik på plats: Inspelning av kör och sång, med playback för medverkande. Exempel: Eurojackpot.
+- Live-event och företag: Ljud när det händer inför publik eller internt på företaget.
+
+## Postproduktion
+- Ljudläggning: Vi klipper och tvättar ljudet, och tar bort brus, distorsion och annat som inte ska höras. Exempel: SBAB, Koppla av, Aquadental.
+- Ljuddesign och foley: Vi bygger ljudvärlden kring bilden och spelar in tramp, rörelser och effekter. Exempel: Nordax, Stör döden.
+- Mix och mastring: Färdig mix för TV, bio och webb, från mono till surround. Exempel: Koppla av, Axess TV, Sveriges Radio.
+- ADR och voiceover: Vi spelar in repliker och speakerröster, hjälper till med röstcasting och låter er regissera på distans. Exempel: Röret, Kronprinsen som försvann.
+- Musik: Komposition och musikläggning för reklam och poddar, och ljudlogotyper. Exempel: Röret, Eurojackpot.
+- Podd och ljudbok: Inspelning, klippning och hjälp hela vägen till publicering.
+- VR och 360: Rumsligt ljud för VR och 360-graders film.
+
+## Produktioner
+- Den blomstertid nu kommer (Film): Ljudinspelning på plats för långfilmen av Crazy Pictures. https://www.youtube.com/watch?v=rGwWeEBI9Z0
+- SBAB, Låda låda låda (Reklam): Inspelning och ljudläggning. Årets roligaste reklamfilm och Bästa musik i reklamfilm på Roygalan 2019. https://www.youtube.com/watch?v=CA-C62sp_-o
+- Koppla av (TV): Inspelning, ljudläggning och mix av Björn Gustafssons humorserie för SVT.
+- Röret (TV): Ljud på studiodelarna, röstinspelning till de animerade figurerna och musikläggning. SVT.
+- Nordax, Det nya vanliga (Reklam): Inspelning och ljuddesign. https://www.youtube.com/watch?v=TT60-FBXIMM
+- Kronprinsen som försvann (TV): Ljudläggning, mix och ADR, i samarbete med LjudBang.
+- SBAB, Boendeekonomi är jättekul (Reklam): Inspelning, ljudläggning och mix av alla sex säsonger.
+- Axess TV (TV): Hundratals intervjuer och samtal under 15 år, inspelade och mixade.
+- Tele2, Obegränsad vänskap (Reklam): Ljudinspelning på plats. https://www.youtube.com/watch?v=Wz2oD3JIA8s
+- Sveriges Radio 100 år (Film): Jubileumsfilm, ljudlagd och mixad av oss.
+- Eurojackpot (Reklam): Körinspelning, playback och musikmix.
+- Stör döden (Film): Inspelning och ljuddesign för Suicide Zero. https://www.youtube.com/watch?v=x8LtrKkpwPc
+- Aquadental (Reklam): Inspelning, playback, ljudläggning och mix av julkampanjen.
+- Matkanalen av Arla (TV): Inspelning av elva säsonger.
+- Kvibille (Reklam): Inspelning med Henrik Lundström.
+
+## Vanliga frågor
+- Vad gör Apear? Apear är ett ljudbolag i Stockholm som spelar in ljud på plats (location-ljud) och gör postproduktion: ljudläggning, ljuddesign, mix och mastring. Vi arbetar med film, reklam, TV, dokumentär och live-event.
+- Var finns Apear? Studion ligger på Åsögatan i Stockholm och tekniklagret i Hägersten. Vi arbetar med produktioner i Sverige och internationellt.
+- Kan ni göra både inspelning och färdig mix? Ja. Vi har till exempel gjort inspelning, ljudläggning och mix av alla sex säsonger av SBAB-serien Boendeekonomi är jättekul. Ni kan också anlita oss för bara det ena.
+- Kan ni hjälpa till med kort varsel? Ofta, ja. Vi har ett brett kontaktnät av frilansare och löser det mesta även när det är bråttom.
+- Kan vi regissera en röstinspelning på distans? Ja. Vid ADR och voiceover kan ni sitta med i studion eller koppla upp er och regissera därifrån ni är.
+- Vilket ljudformat ska vi leverera? Helst AAF i 48 kHz och 24 bitar. Om det inte går tar vi emot OMF med separata ljudfiler. Skicka gärna med bild i 1080p.
+
+## Kontakt
+- Webb: https://www.apear.se/
+- Allmänt: info@apear.se
+- Erik Johansson: erik@apear.se, 070-090 79 70
+- Edvard Saare: edvard@apear.se, 076-290 15 54

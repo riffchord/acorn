@@ -1,0 +1,5 @@
+# Adresser från den gamla WordPress-sajten
+/loggain /#kontakt 302
+/loggain/ /#kontakt 302
+/index.php / 301
+/work/* /#produktioner 301
